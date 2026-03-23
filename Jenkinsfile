@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_IMAGE = "sujan123345/myapp"
+        DOCKER_IMAGE = "sujan123345/pic"
     }
 
     stages {
